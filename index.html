@@ -2,109 +2,181 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Engin's Website</title>
   <style>
-    * {
-      font-family: "Times New Roman", Times, serif;
-      color: #000000;
-    }
     body {
-      margin: 15px;
-      padding: 0;
-      text-align: left;
-      white-space: nowrap;
-      background-color: #ffffff;
-      font-size: 16px;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      line-height: 1.6;
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 15px;
+      color: #000;
+      background-color: #fff;
     }
-    a, a:visited, a:hover, a:active {
-      color: #000000;
-      text-decoration: underline;
+    h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
     }
-    .tr, .tr a, .tr a:visited, .tr a:hover, .tr a:active {
-      color: #005500;
+    h2 {
+      font-size: 1.4em;
+      margin-top: 40px;
     }
-    img {
-      display: block;
-      margin-top: 8px;
-      margin-bottom: 12px;
-      max-width: 450px;
+    nav {
+      margin-bottom: 15px;
+    }
+    nav a {
+      color: #000;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #888;
+      margin: 15px 0;
+    }
+    .tr {
+      color: #555555;
+    }
+    .intro {
+      margin-bottom: 30px;
+    }
+    .project-entry {
+      margin-bottom: 40px;
+    }
+    .project-title {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    .project-title-tr {
+      color: #555555;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+    .project-images img {
+      max-width: 100%;
       height: auto;
+      display: block;
+      margin-bottom: 15px;
+    }
+    footer {
+      margin-top: 50px;
+      padding-top: 20px;
+      border-top: 1px solid #888;
     }
   </style>
 </head>
 <body>
 
   <h1>Engin's Website</h1>
-  <p>
-	<a href="index.html">1. Architecture</a> | 
-	<a href="archeology.html">2. Archeology</a> | 
-	<a href="history.html">3. History</a> | 
-	<a href="deep-nerd.html">4. Deep Nerd</a> | 
-	<a href="exemplary.html">5. Exemplary Websites</a> | 
-	<a href="library.html">6. My Library</a>
-  </p>
+
+  <nav>
+    <strong>1. Architecture</strong> | 
+    <a href="archeology.html">2. Archeology</a> | 
+    <a href="history.html">3. History</a> | 
+    <a href="deepnerd.html">4. Deep Nerd</a> | 
+    <a href="exemplary.html">5. Exemplary Websites</a> | 
+    <a href="library.html">6. My Library</a>
+  </nav>
 
   <hr>
 
-  <p>Engin, born in İzmir, here displays his inquiry so that what was achieveable by humans may not become forgotten in time.</p>
-  <p class="tr">Engin, İzmir doğumlu, bir zamanlar insanların neleri başardığı unutulmasın diye bunları yazdı.</p>
+  <div class="intro">
+    <p>Engin, born in İzmir, here displays his inquiry so that what was achieveable by humans may not become forgotten in time.</p>
+    <p class="tr">Engin, İzmir doğumlu, bir zamanlar insanların neleri başardığı unutulmasın diye bunları yazdı.</p>
+  </div>
 
-  <br>
+  <div class="project-entry">
+    <div class="project-title">1. Foça, Reha Midilli / 162-166</div>
+    <div class="project-images">
+      <img src="1.1.jpg" alt="1. Foça, Reha Midilli / 162-166">
+    </div>
+  </div>
 
-  <p>1. Foça, Reha Midilli / 162-166</p>
-  <img src="1.1.jpg" alt="1. Foça, Reha Midilli / 162-166">
+  <div class="project-entry">
+    <div class="project-title">2. Foça, Reha Midilli / 164</div>
+    <div class="project-images">
+      <img src="1.2.jpg" alt="2. Foça, Reha Midilli / 164">
+    </div>
+  </div>
 
-  <p>2. Foça, Reha Midilli / 164</p>
-  <img src="1.2.jpg" alt="2. Foça, Reha Midilli / 164">
+  <div class="project-entry">
+    <div class="project-title">3. Foça, 210/71A</div>
+    <div class="project-images">
+      <img src="1.3.jpg" alt="3. Foça, 210/71A">
+    </div>
+  </div>
 
-  <p>3. Foça, 210/71A</p>
-  <img src="1.3.jpg" alt="3. Foça, 210/71A">
+  <div class="project-entry">
+    <div class="project-title">4. Foça, 175/13</div>
+    <div class="project-images">
+      <img src="1.4.jpg" alt="4. Foça, 175/13">
+    </div>
+  </div>
 
-  <p>4. Foça, 175/13</p>
-  <img src="1.4.jpg" alt="4. Foça, 175/13">
+  <div class="project-entry">
+    <div class="project-title">5. Modern House with Symmetric Facade</div>
+    <p class="project-title-tr">Simetrik Cepheli Modern Ev</p>
+    <div class="project-images">
+      <img src="1.5.1.jpg" alt="5. Modern House with Symmetric Facade - 1">
+      <img src="1.5.2.jpg" alt="5. Modern House with Symmetric Facade - 2">
+      <img src="1.5.3.jpg" alt="5. Modern House with Symmetric Facade - 3">
+    </div>
+  </div>
 
-  <p>
-    5. Modern House with Symmetric Facade<br>
-    <span class="tr">Simetrik Cepheli Modern Ev</span>
-  </p>
-  <img src="1.5.1.jpg" alt="5. Modern House with Symmetric Facade - 1">
-  <img src="1.5.2.jpg" alt="5. Modern House with Symmetric Facade - 2">
-  <img src="1.5.3.jpg" alt="5. Modern House with Symmetric Facade - 3">
+  <div class="project-entry">
+    <div class="project-title">6. Luxury Summer House</div>
+    <p class="project-title-tr">Lüks Sayfiye Evi</p>
+    <div class="project-images">
+      <img src="1.6.jpg" alt="6. Luxury Summer House">
+    </div>
+  </div>
 
-  <p>
-    6. Luxury Summer House<br>
-    <span class="tr">Lüks Sayfiye Evi</span>
-  </p>
-  <img src="1.6.jpg" alt="6. Luxury Summer House">
+  <div class="project-entry">
+    <div class="project-title">7. Foça, Reha Midilli / 140</div>
+    <div class="project-images">
+      <img src="1.7.jpg" alt="7. Foça, Reha Midilli / 140">
+    </div>
+  </div>
 
-  <p>7. Foça, Reha Midilli / 140</p>
-  <img src="1.7.jpg" alt="7. Foça, Reha Midilli / 140">
+  <div class="project-entry">
+    <div class="project-title">8. Single Storey House in Urla</div>
+    <p class="project-title-tr">Urla'da Bir Katlı Ev</p>
+    <div class="project-images">
+      <img src="1.8.1.jpg" alt="8. Single Storey House in Urla - 1">
+      <img src="1.8.2.jpg" alt="8. Single Storey House in Urla - 2">
+    </div>
+  </div>
 
-  <p>
-    8. Single Storey House in Urla<br>
-    <span class="tr">Urla'da Bir Katlı Ev</span>
-  </p>
-  <img src="1.8.1.jpg" alt="8. Single Storey House in Urla - 1">
-  <img src="1.8.2.jpg" alt="8. Single Storey House in Urla - 2">
+  <div class="project-entry">
+    <div class="project-title">9. Byzantine Mansion</div>
+    <p class="project-title-tr">Rûm Malikânesi</p>
+    <div class="project-images">
+      <img src="1.9.1.jpg" alt="9. Byzantine Mansion - 1">
+      <img src="1.9.2.jpg" alt="9. Byzantine Mansion - 2">
+    </div>
+  </div>
 
-  <p>
-    9. Byzantine Mansion<br>
-    <span class="tr">Rûm Malikânesi</span>
-  </p>
-  <img src="1.9.1.jpg" alt="9. Byzantine Mansion - 1">
-  <img src="1.9.2.jpg" alt="9. Byzantine Mansion - 2">
+  <div class="project-entry">
+    <div class="project-title">10. Urla, Park Sokak / 19</div>
+    <div class="project-images">
+      <img src="1.10.jpg" alt="10. Urla, Park Sokak / 19">
+    </div>
+  </div>
 
-  <p>10. Urla, Park Sokak / 19</p>
-  <img src="1.10.jpg" alt="10. Urla, Park Sokak / 19">
+  <div class="project-entry">
+    <div class="project-title">11. Alsancak, 1480 / 4</div>
+    <div class="project-images">
+      <img src="1.11.jpg" alt="11. Alsancak, 1480 / 4">
+    </div>
+  </div>
 
-  <p>11. Alsancak, 1480 / 4</p>
-  <img src="1.11.jpg" alt="11. Alsancak, 1480 / 4">
+  <p><em>Last revised: December 9, 2026</em><br>
+  <em class="tr">Son güncelleme: 9 Aralık 2026</em></p>
 
-  <hr>
-
-  <h2>Contact / <span class="tr">İletişim</span></h2>
-  <p><a href="mailto:engin.ege.yormaz@gmail.com">engin.ege.yormaz@gmail.com</a></p>
-  <p><small>&copy; 2026 All rights reserved, <span class="tr">&copy; 2026 Tüm hakları saklıdır.</span></small></p>
+  <footer>
+    <h2>Contact / <span class="tr">İletişim</span></h2>
+    <p><a href="mailto:engin.ege.yormaz@gmail.com">engin.ege.yormaz@gmail.com</a></p>
+    <p>© 2026 All rights reserved, <span class="tr">© 2026 Tüm hakları saklıdır.</span></p>
+  </footer>
 
 </body>
 </html>
